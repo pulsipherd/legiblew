@@ -1,0 +1,14 @@
+{
+    "id": "legiblew-locking",
+    "name": "Legiblew Locking",
+    "version": "0.03",
+    "description": "Large, legible time display with color-coded battery and date info.",
+    "type": "clock",
+    "tags": "clock, health, time, simple",
+    "supports": ["BANGLEJS2"],
+    "src": "legiblew-locking.app.js",
+    "files": [
+      "legiblew-locking.info",
+      "legiblew-locking.app.js"
+    ]
+}
